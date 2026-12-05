@@ -31,8 +31,11 @@ Skills above are limited to tools I have used in jobs, internships, or the proje
 
 ## Selected projects
 
+### [Credit Risk Scorecard](https://github.com/kasigila/credit-risk-scorecard)
+A bank style credit risk scorecard built on the public Statlog German Credit data (1,000 past borrowers). Half the project is SQL: portfolio questions like which loan lengths and purposes carry the highest bad rates. The other half is a logistic regression model that scores each applicant's risk, tested on 300 applicants it never saw during training, with a cutoff analysis showing the trade-off a lender faces between approval rate and bad loans. It rebuilds, on public data, the kind of credit risk work I did at NMB Bank.
+
 ### [VitaConnect](https://github.com/kasigila/VitaConnectProject)
-A small Python prototype for remote diagnostics, built as the technical starting point for ImaraCare. A simulated device generates vital-sign readings, applies threshold rules for blood oxygen, blood glucose, and blood pressure, and sends the result to a Flask server that stores records for review. It is a prototype with simulated data and rule-based logic. The README says exactly what it does and what it does not do yet.
+VitaConnect is the working prototype behind ImaraCare, my remote diagnostics project, built for settings where the nearest clinic can be far away. A simulated device generates vital sign readings and checks them against threshold rules, and a symptom assessment engine sorts a case into emergency, urgent, routine, or self-care, with red flag symptoms and low oxygen readings escalating the result straight away. A Flask server ties it together with four endpoints, including a clinic lookup that can filter for telemedicine options, and a pytest suite covers every triage level. A live demo runs in the browser at [kasigila.github.io/VitaConnectProject](https://kasigila.github.io/VitaConnectProject/), using the same triage logic as the Python version. The assessment engine is rule-based triage logic, the same style real triage protocols use, and the README is direct about that and about the trained model being future work.
 
 ### [Trajectory](https://github.com/kasigila/trajectory)
 A browser-only app for exploring dated body-weight scenarios, live at [kasigila.github.io/trajectory](https://kasigila.github.io/trajectory/). It implements the published Hall dynamic adult model (Hall et al., Lancet 2011) in TypeScript, keeps all data in the browser, and ships with a Vitest test suite covering the model, forecasting, and state logic.
